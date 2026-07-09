@@ -1,6 +1,6 @@
 # ExcelXLSXWorksheetReader
 
-## Read Excel XLSX format (from a file or from a stream) and
+## Read Excel Workbook (XLSX) format (from a file or from a stream) and
 
 1. Get the list of found tab names, or
 2. Get the data cells of an existing tab (of Worksheet type), and
